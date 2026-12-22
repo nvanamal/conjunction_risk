@@ -1,0 +1,10 @@
+# Keep local input and generated feature data out of Git.
+train_data.csv
+test_data.csv
+test_data_private.csv
+train_history_features.csv
+test_history_features.csv
+project2a_reviewer1_results/
+.venv/
+__pycache__/
+*.pyc
