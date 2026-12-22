@@ -1,0 +1,20 @@
+{
+  "analysis": "Reconstructed historical CDM features",
+  "cutoff_days": 2.0,
+  "random_seed": 42,
+  "training_rows": 162634,
+  "public_test_rows": 24484,
+  "private_test_rows": 2167,
+  "eligible_training_events": 11942,
+  "official_test_events": 2167,
+  "history_feature_columns": [
+    "risk",
+    "miss_distance",
+    "mahalanobis_distance",
+    "max_risk_scaling"
+  ],
+  "train_history_violations": 0,
+  "test_history_violations": 0,
+  "mean_train_history_count": 9.373555518338637,
+  "mean_test_history_count": 11.298569450853714
+}

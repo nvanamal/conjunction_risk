@@ -1,0 +1,51 @@
+{
+  "analysis": "Reconstructed snapshot versus history comparison, not exact original notebook reproduction",
+  "training_events": 11942,
+  "official_test_events": 2167,
+  "snapshot_features": 45,
+  "additional_history_features": 29,
+  "model_configuration": {
+    "n_estimators": 100,
+    "min_samples_leaf": 4,
+    "max_features": 0.8,
+    "random_state": 42
+  },
+  "results": [
+    {
+      "Model": "Snapshot Extra Trees",
+      "Split": "validation",
+      "MAE": 2.8618753768366525,
+      "RMSE": 5.091663163584076,
+      "R2": 0.7219953031034932
+    },
+    {
+      "Model": "Snapshot Extra Trees",
+      "Split": "official_test",
+      "MAE": 3.665544660150256,
+      "RMSE": 6.3435975509009825,
+      "R2": 0.42843605321494904
+    },
+    {
+      "Model": "History Extra Trees",
+      "Split": "validation",
+      "MAE": 2.8019937300303854,
+      "RMSE": 5.0123467514532924,
+      "R2": 0.7305891898686803
+    },
+    {
+      "Model": "History Extra Trees",
+      "Split": "official_test",
+      "MAE": 3.583444186898227,
+      "RMSE": 6.248339908839243,
+      "R2": 0.44547277244043026
+    }
+  ],
+  "absolute_mae_improvement": 0.08210047325202856,
+  "relative_mae_improvement_percent": 2.2397891954387794,
+  "bootstrap_iterations": 2000,
+  "bootstrap_95_ci": [0.019224803796010263, 0.14175571780397997],
+  "higher_risk_threshold_log10": -7.432315064471351,
+  "higher_risk_event_count": 197,
+  "snapshot_average_precision": 0.3950532987898621,
+  "history_average_precision": 0.42612459731563695
+}

@@ -17,7 +17,7 @@ python project2a_reviewer1_validation.py
 
 The scripts write to `project2a_reviewer1_results/` next to the scripts; this separate directory prevents overwriting the original repository's pipeline outputs. A repeat execution is not needed merely to verify the archived test evaluation. See the published CSVs in [../results/](../results/).
 
-Author-reported execution versions: Python 3.8.0, NumPy 1.24.4, pandas 2.0.3, scikit-learn 1.3.2, matplotlib 3.7.5, joblib 1.3.2. The full PyCharm `pip freeze` export remains to be obtained; this list is not a complete dependency lock.
+Author-reported execution versions: Python 3.8.0, NumPy 1.24.4, pandas 2.0.3, scikit-learn 1.3.2, matplotlib 3.7.5, joblib 1.3.2. The author-supplied [pip freeze inventory](requirements_reconstructed.txt) lists 58 package pins from a shared PyCharm environment; it is not a tested minimal installation specification.
 
 ## Verification without refitting
 
@@ -25,10 +25,10 @@ Author-reported execution versions: Python 3.8.0, NumPy 1.24.4, pandas 2.0.3, sc
 python verify_evaluation.py
 ```
 
-This checks the official-test files, verifies the author-reported rounded cutoff against labels, regenerates all 2,000 paired bootstrap values, and verifies all ranked budget results and subgroup errors. It does not establish the training quantile from raw training data or verify model fitting.
+This checks the official-test files, verifies the author-reported cutoff rounded to six decimal places against labels (the full-precision reported cutoff is -7.432315064471351), regenerates all 2,000 paired bootstrap values, and verifies all ranked budget results and subgroup errors. It does not establish the training quantile from raw training data or verify model fitting.
 
 ## Reproducibility status
 
-See [author_reported_execution_record.md](author_reported_execution_record.md) for the audit values and provenance. The actual executed JSON files, full environment export and SHA-256 hashes of the author's input files are pending preservation. Do not substitute generated summaries for the original execution artifacts. See [capture_reproducibility.ps1](capture_reproducibility.ps1) for commands to capture the missing files in the active PyCharm environment without rerunning the models.
+See [author_reported_execution_record.md](author_reported_execution_record.md) for the audit values and provenance. The [Phase 1 audit transcription](history_feature_audit_transcribed.json), [Phase 2 summary excerpt](phase2_reviewer1_summary_excerpt.json), [package inventory](requirements_reconstructed.txt), and [dataset checksums](dataset_sha256.txt) are archived from author-supplied execution text; see [execution-record provenance](execution_records_provenance.md). The full-precision threshold agrees with all 2,167 test labels (197 positives). The source JSON files were not supplied as byte-identical files and the Phase 2 paste omitted its tail. The input hashes have not been independently recomputed from raw bytes. See [capture_reproducibility.ps1](capture_reproducibility.ps1) for optional capture of the original files without rerunning models.
 
 This retrospective research is not designed to make operational collision-avoidance or maneuver-planning decisions.

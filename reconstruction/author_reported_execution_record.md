@@ -15,7 +15,7 @@ These values were supplied by the author from earlier PyCharm outputs. This note
 | Training post-snapshot temporal violations | 0 |
 | Test post-snapshot temporal violations | 0 |
 
-Phase 2 training-derived 90th-percentile threshold, reported to six decimal places: **-7.432315 log10-risk units**. Independently checked against all 2,167 paired evaluation rows: every supplied higher-risk label agrees with applying this rounded threshold; 197 events are positive. The exact unrounded training quantile has not been independently recomputed.
+Phase 2 training-derived 90th-percentile threshold, reported at full precision: **-7.432315064471351 log10-risk units**. Independently checked against all 2,167 paired evaluation rows: every supplied higher-risk label agrees with applying this threshold; 197 events are positive. The training quantile has not been independently recomputed from the raw training data.
 
 | Reported execution software | Version |
 |---|---|
@@ -26,4 +26,4 @@ Phase 2 training-derived 90th-percentile threshold, reported to six decimal plac
 | matplotlib | 3.7.5 |
 | joblib | 1.3.2 |
 
-Pending: the original Phase 1 and Phase 2 JSON output files, complete active-venv package export, and SHA-256 hashes of the original local input CSVs. These are distinct from the unrecovered original notebook environment.
+The author-supplied Phase 1 audit text, Phase 2 summary excerpt, 58-package inventory and three SHA-256 hashes are now archived here. See [execution_records_provenance.md](execution_records_provenance.md). The byte-identical original JSON files and omitted Phase 2 tail have not been supplied. Raw input hashes have not been independently recomputed. These are distinct from the unrecovered original notebook environment.
